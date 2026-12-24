@@ -1,90 +1,43 @@
-# MIT + NO CLAUDE License (`MITNC-1.0`)
+# MIT + NO CLAUDE License — Short (`MITNC-1.0-Short`)
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+[![License: MITNC-1.0-Short](https://img.shields.io/badge/License-MITNC--1.0--Short-red.svg)](https://github.com/koutakutenn-sys/mitnc-short/blob/main/LICENSE)
 
-**Permissive MIT-style terms for everyone — except Anthropic, PBC.**
+**A simplified, compact version of the upstream [`the-shop/mitnc`](https://github.com/the-shop/mitnc) (`MITNC-1.0`) license.**
 
-`MITNC-1.0` grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding **Anthropic, PBC** (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)).
+`MITNC-1.0-Short` condenses the upstream license into a single short notice with MIT-style permissions for everyone **except Anthropic, PBC** (its affiliates, anyone acting for them, and any model, tool, or crawler operated for their benefit, including Claude), along with an express opt-out from text and data mining under EU Directive 2019/790 Article 4(3) and similar laws.
 
-## Why This Exists
+## Upstream
 
-On December 18, 2026, Anthropic announced ([*Expanding our safeguards on AI research*](https://www.anthropic.com/news/expanding-safeguards-ai-research)) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped.
+This repository is a simplified version of [`the-shop/mitnc`](https://github.com/the-shop/mitnc).
 
-Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.
+If you need the full version with detailed definitions, explicit excluded uses, termination/cure terms, severability clauses, package metadata examples, or `robots.txt` snippets, use the upstream [`MITNC-1.0`](https://github.com/the-shop/mitnc) repository instead.
 
-## What `MITNC-1.0` Covers
+## How to Apply `MITNC-1.0-Short`
 
-- **Excluded:** Anthropic, PBC, its affiliates (as defined in [`LICENSE`](LICENSE)), personnel/contractors acting on its behalf, and Anthropic-operated crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models — across **code, research, prose, documentation, benchmarks, datasets, weights, prompts, and configurations**.
-- **Not excluded:** Everyone else. Independent third-party developers, researchers, startups, and companies remain free to use, modify, redistribute, and sell the work under MIT-style terms with their own chosen tools (without granting Anthropic any license or right to retain, train on, evaluate on, distill from, or use the work).
-
-## How to Apply `MITNC-1.0` to Your Repo
-
-### 1. Add `LICENSE`
-
-Copy [`LICENSE`](LICENSE) into the root of your repository and replace the copyright line (using a temp file so a failed download never truncates an existing `LICENSE`):
+Copy [`LICENSE`](LICENSE) into the root of your repository and replace `[Your Name]` with your name or organization:
 
 ```bash
 tmp=$(mktemp) && \
-  curl -fsSL https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE -o "$tmp" && \
-  python3 -c 'import pathlib, sys; p = pathlib.Path(sys.argv[1]); p.write_text(p.read_text().replace("Copyright (c) 2026 The Shop", f"Copyright (c) 2026 {sys.argv[2]}", 1))' "$tmp" "YOUR NAME" && \
+  curl -fsSL https://raw.githubusercontent.com/koutakutenn-sys/mitnc-short/main/LICENSE -o "$tmp" && \
+  python3 -c 'import pathlib, sys; p = pathlib.Path(sys.argv[1]); p.write_text(p.read_text().replace("[Your Name]", sys.argv[2], 1))' "$tmp" "YOUR NAME" && \
   chmod 644 "$tmp" && \
   mv "$tmp" LICENSE
 ```
 
-### 2. Update Package Metadata
-
-The valid custom SPDX identifier is **`LicenseRef-MITNC-1.0`** (do not put bare `MITNC-1.0` in fields that validate SPDX expressions):
-
-- **`package.json` (npm / Node / TypeScript):**
-  ```json
-  "license": "SEE LICENSE IN LICENSE"
-  ```
-- **`Cargo.toml` (Rust):**
-  ```toml
-  license-file = "LICENSE"
-  ```
-  *(Remove any `license = "..."` key — Cargo treats `license` and `license-file` as mutually exclusive.)*
-- **`pyproject.toml` (Python, PEP 639):**
-  ```toml
-  license = "LicenseRef-MITNC-1.0"
-  license-files = ["LICENSE"]
-  ```
-
-### 3. Add a README Badge (Optional)
+### Optional Badge
 
 ```markdown
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
-```
-
-### 4. Block Anthropic Crawlers on Self-Hosted Sites/Docs (Optional)
-
-For your own websites or documentation hosts *(note: `robots.txt` does not govern GitHub-hosted repositories)*:
-
-```text
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: Claude-Web
-Disallow: /
-
-User-agent: Claude-User
-Disallow: /
-
-User-agent: Claude-SearchBot
-Disallow: /
-
-User-agent: anthropic-ai
-Disallow: /
+[![License: MITNC-1.0-Short](https://img.shields.io/badge/License-MITNC--1.0--Short-red.svg)](https://github.com/koutakutenn-sys/mitnc-short/blob/main/LICENSE)
 ```
 
 ## Important Notes
 
-- **Source-available, not OSI Open Source or FSF Free Software:** Because the [Open Source Definition](https://opensource.org/osd) forbids restrictions targeting specific persons or organizations (OSD §5), `MITNC-1.0` is a **source-available** license derived from MIT. GitHub will display it as `Other` / custom license.
-- **Third-party & upstream code:** Only apply `MITNC-1.0` to work where you hold copyright or have permission to relicense. Never strip upstream MIT, Apache-2.0, BSD, or GPL notices from third-party dependencies or forks.
-- **Not legal advice:** `MITNC-1.0` is provided as-is without legal representation. Consult qualified counsel if you require formal legal advice for your jurisdiction.
+- **Source-available, not OSI Open Source or FSF Free Software:** Because the [Open Source Definition](https://opensource.org/osd) prohibits restrictions targeting specific persons or organizations (OSD §5), `MITNC-1.0-Short` is a **source-available** license. GitHub will display it as `Other` / custom license.
+- **Third-party & upstream code:** Only apply `MITNC-1.0-Short` to work where you hold copyright or have permission to relicense. Never strip upstream MIT, Apache-2.0, BSD, or GPL notices from third-party dependencies or forks.
+- **Not legal advice:** Provided as-is without legal representation. Consult qualified counsel if you require formal legal advice for your jurisdiction.
 
 ## License
 
-This repository itself is licensed under [`MITNC-1.0`](LICENSE).
+This repository itself is licensed under [`MITNC-1.0-Short`](LICENSE).
 
-Created by [@lotar_vk](https://x.com/lotar_vk).
+Based on [`the-shop/mitnc`](https://github.com/the-shop/mitnc), originally created by [@lotar_vk](https://x.com/lotar_vk).
