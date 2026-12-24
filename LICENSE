@@ -1,6 +1,6 @@
 MIT + NO CLAUDE License (MITNC-1.0-Short)
 
-Copyright (c) 2026 [Your Name]
+Copyright (c) 2026 KouTakutenn
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Work"), except any
@@ -13,9 +13,11 @@ The above copyright notice, this permission notice, and the exclusion below
 shall be included in all copies, substantial portions, or derivative works
 (including datasets and trained weights) of the Work. "Excluded Party" means
 Anthropic, PBC, its affiliates, anyone acting for them, and any model, tool,
-or crawler operated for their benefit (including Claude). All rights are
-reserved against Excluded Parties, including an express opt-out from text and
-data mining under EU Directive 2019/790 Article 4(3) and similar laws.
+or crawler owned, operated, or controlled by Anthropic, PBC or its affiliates
+(including Claude). Any purported license or sublicense to an Excluded Party
+is void. All rights are reserved against Excluded Parties, including an
+express opt-out from text and data mining under EU Directive 2019/790 Article
+4(3) and similar laws.
 
 THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
